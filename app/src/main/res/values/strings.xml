@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SilentTimer</string>
+    <string name="tile_label">SilentTimer</string>
+    <string name="channel_active_name">Timer Senyap Aktif</string>
+    <string name="channel_active_desc">Menampilkan hitung mundur selama mode senyap berlangsung</string>
+    <string name="channel_restored_name">Suara Kembali Normal</string>
+    <string name="channel_restored_desc">Pemberitahuan singkat ketika suara HP otomatis dikembalikan</string>
+</resources>
